@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #11161d; color: #f2f5fa; font: 1rem/1.55 system-ui, sans-serif; }
+main { max-width: 1580px; margin: auto; padding: 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "instructions a" "reference b"; gap: 14px; }
+.instructions, figure { margin: 0; background: #1b222c; border: 1px solid #354050; border-radius: 12px; overflow: hidden; }
+.instructions { grid-area: instructions; padding: clamp(16px, 2vw, 28px); }
+.reference { grid-area: reference; }.result-a { grid-area: a; }.result-b { grid-area: b; }
+header, .controls { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+h1 { font-size: clamp(1.5rem, 2.8vw, 2.3rem); line-height: 1.15; margin: .65em 0 .45em; }
+p { margin: .6em 0; }
+progress { width: 100%; height: 6px; accent-color: #95e3cc; }
+fieldset { border: 0; padding: 0; margin: 12px 0; }
+legend { font-weight: 650; }
+label { display: inline-flex; gap: 6px; align-items: center; padding: 7px 11px; margin: 7px 5px 0 0; border: 1px solid #637185; border-radius: 7px; cursor: pointer; }
+label:has(input:checked) { border-color: #95e3cc; background: #243b3c; }
+input { accent-color: #95e3cc; }
+button { font: inherit; border-radius: 7px; border: 1px solid #637185; padding: 5px 12px; cursor: pointer; background: #2b3543; color: inherit; }
+button:focus-visible, input:focus-visible { outline: 2px solid #95e3cc; outline-offset: 3px; }
+button:disabled { opacity: .45; cursor: default; }
+#next:not(:disabled), #submit:not(:disabled) { background: #95e3cc; color: #132624; border-color: #95e3cc; }
+#status { color: #c5d1df; min-height: 1.55em; }
+figure { display: flex; flex-direction: column; }
+figcaption { padding: 6px 12px; font-weight: 650; }
+img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: contain; background: #0b0e13; flex: 1; min-height: 0; }
+@media (max-width: 650px) { main { padding: 8px; gap: 8px; grid-template-areas: "instructions instructions" "reference reference" "a b"; } }

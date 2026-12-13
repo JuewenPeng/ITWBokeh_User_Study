@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图像焦点转换评测</title>
+<link rel="stylesheet" href="style.css?v=1d108c6b77aa">
+<script defer src="config.js?v=ad87505ab983"></script>
+<script defer src="stimuli.js?v=2b78779de713"></script>
+<script defer src="survey.js?v=3c991734cb3c"></script>
+</head>
+<body>
+<main>
+  <section class="instructions" aria-labelledby="title">
+    <header><span id="progress"></span><button type="button" id="language" lang="en">English</button></header>
+    <progress id="bar" value="0"></progress>
+    <h1 id="title">图像焦点转换评测</h1>
+    <p id="description"></p>
+    <fieldset id="choices">
+      <legend id="question"></legend>
+      <label><input type="radio" name="choice" value="A"> <span id="chooseA"></span></label>
+      <label><input type="radio" name="choice" value="B"> <span id="chooseB"></span></label>
+      <label><input type="radio" name="choice" value="tie"> <span id="chooseTie"></span></label>
+    </fieldset>
+    <div class="controls">
+      <button id="previous" type="button"></button>
+      <button id="next" type="button"></button>
+      <button id="submit" type="button"></button>
+      <button id="restart" type="button" hidden></button>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+  </section>
+  <figure class="reference"><figcaption id="referenceLabel"></figcaption><img id="reference" alt=""></figure>
+  <figure class="result-a"><figcaption>A</figcaption><img id="imageA" alt=""></figure>
+  <figure class="result-b"><figcaption>B</figcaption><img id="imageB" alt=""></figure>
+</main>
+</body>
+</html>
